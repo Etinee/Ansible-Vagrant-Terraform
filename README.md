@@ -1,6 +1,6 @@
 # Lab to automate the deployment of a LAMP and Wordpress on a local VM with Ansible and Vagrant or Terraform. 
 
-This lab is using the ansible collection `mateplo.wordpress_lab`. 
+This lab is using the ansible collection [`mateplo.wordpress_lab`](https://galaxy.ansible.com/ui/repo/published/mateplo/wordpress_lab/). 
 
 ## Vagrant 
 
